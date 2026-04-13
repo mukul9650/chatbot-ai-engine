@@ -1,0 +1,12 @@
+# AI Engine Celery worker
+FROM python:3.12-slim
+
+WORKDIR /app
+
+RUN pip install uv
+COPY pyproject.toml uv.lock* ./
+RUN uv sync --frozen --no-dev
+
+COPY app ./app
+
+CMD ["uv", "run", "celery", "-A", "app.workers.celery_app", "worker", "-Q", "default,heavy", "-c", "2", "-l", "info"]

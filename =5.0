@@ -1,0 +1,44 @@
+WARNING: Ignoring invalid distribution -yarrow (/home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages)
+Collecting cohere
+  Downloading cohere-5.20.7-py3-none-any.whl.metadata (3.6 kB)
+Collecting fastavro<2.0.0,>=1.9.4 (from cohere)
+  Downloading fastavro-1.12.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.8 kB)
+Requirement already satisfied: httpx>=0.21.2 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from cohere) (0.28.1)
+Requirement already satisfied: pydantic>=1.9.2 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from cohere) (2.10.6)
+Requirement already satisfied: pydantic-core>=2.18.2 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from cohere) (2.27.2)
+Requirement already satisfied: requests<3.0.0,>=2.0.0 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from cohere) (2.31.0)
+Requirement already satisfied: tokenizers<1,>=0.15 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from cohere) (0.22.2)
+Collecting types-requests<3.0.0,>=2.0.0 (from cohere)
+  Downloading types_requests-2.32.4.20260107-py3-none-any.whl.metadata (2.0 kB)
+Requirement already satisfied: typing_extensions>=4.0.0 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from cohere) (4.12.2)
+Requirement already satisfied: charset-normalizer<4,>=2 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from requests<3.0.0,>=2.0.0->cohere) (3.3.2)
+Requirement already satisfied: idna<4,>=2.5 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from requests<3.0.0,>=2.0.0->cohere) (2.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from requests<3.0.0,>=2.0.0->cohere) (2.3.0)
+Requirement already satisfied: certifi>=2017.4.17 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from requests<3.0.0,>=2.0.0->cohere) (2025.1.31)
+Requirement already satisfied: huggingface-hub<2.0,>=0.16.4 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from tokenizers<1,>=0.15->cohere) (0.36.0)
+Requirement already satisfied: filelock in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers<1,>=0.15->cohere) (3.13.1)
+Requirement already satisfied: fsspec>=2023.5.0 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers<1,>=0.15->cohere) (2024.12.0)
+Requirement already satisfied: packaging>=20.9 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers<1,>=0.15->cohere) (24.2)
+Requirement already satisfied: pyyaml>=5.1 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers<1,>=0.15->cohere) (6.0.2)
+Requirement already satisfied: tqdm>=4.42.1 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers<1,>=0.15->cohere) (4.67.1)
+Requirement already satisfied: hf-xet<2.0.0,>=1.1.3 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from huggingface-hub<2.0,>=0.16.4->tokenizers<1,>=0.15->cohere) (1.2.0)
+Requirement already satisfied: anyio in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from httpx>=0.21.2->cohere) (4.8.0)
+Requirement already satisfied: httpcore==1.* in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from httpx>=0.21.2->cohere) (1.0.7)
+Requirement already satisfied: h11<0.15,>=0.13 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from httpcore==1.*->httpx>=0.21.2->cohere) (0.14.0)
+Requirement already satisfied: annotated-types>=0.6.0 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from pydantic>=1.9.2->cohere) (0.7.0)
+Requirement already satisfied: exceptiongroup>=1.0.2 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from anyio->httpx>=0.21.2->cohere) (1.2.2)
+Requirement already satisfied: sniffio>=1.1 in /home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages (from anyio->httpx>=0.21.2->cohere) (1.3.1)
+Downloading cohere-5.20.7-py3-none-any.whl (323 kB)
+Downloading fastavro-1.12.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 11.0 MB/s  0:00:00
+
+Downloading types_requests-2.32.4.20260107-py3-none-any.whl (20 kB)
+WARNING: Ignoring invalid distribution -yarrow (/home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages)
+Installing collected packages: types-requests, fastavro, cohere
+
+
+WARNING: Ignoring invalid distribution -yarrow (/home/kishan.yadav@san.soft/anaconda3/lib/python3.10/site-packages)
+Successfully installed cohere-5.20.7 fastavro-1.12.1 types-requests-2.32.4.20260107
+
+[notice] A new release of pip is available: 25.3 -> 26.0.1
+[notice] To update, run: pip install --upgrade pip
